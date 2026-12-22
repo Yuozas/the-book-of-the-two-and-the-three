@@ -10,6 +10,7 @@
 *A scripture of cursed geometry.* Set down by Yuozas.
 
 <p align="center">
+  <a href="https://euphelia.eu/codex/"><b>Read it online</b></a> ·
   <a href="the-2to3-bible.pdf"><b>Read the PDF (EN, 132pp)</b></a> ·
   <a href="the-2to3-bible-ru.pdf"><b>Русская версия</b></a> ·
   <a href="the-2to3-bible-lt.pdf"><b>Lietuviškas leidimas</b></a> ·
